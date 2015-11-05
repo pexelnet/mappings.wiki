@@ -1,6 +1,6 @@
 Mappings.json contains mapping **custom item** to existing item in Minecraft.
 
-Pro TIP: Learn to learn from examples!
+> Pro TIP: Learn to learn from examples!
 
 This is example:
 
