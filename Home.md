@@ -1,1 +1,1 @@
-Welcome to the mappings wiki!
+Please select other page!
